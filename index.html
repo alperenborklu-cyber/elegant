@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUXURY LIVING - Exclusive Ultra-Luxury Private Residences</title>
+  <meta name="description" content="LUXURY LIVING: The ultimate sanctuary of ultra-luxury. Exclusively reserved for VIP registration, private presentations, and elite residences.">
+  
+  <!-- Font Awesome for premium icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Fancy Preloader (Exclusivity & Luxury) -->
+  <div id="preloader">
+    <div class="preloader-content">
+      <div class="preloader-icon">
+        <svg class="preloader-img" viewBox="0 0 100 100" fill="none" stroke="var(--color-gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="width: 140px; height: 140px;">
+          <!-- Modern Luxury Mansion with Semi-Circular Arch Roof -->
+          <path d="M20 80 L20 45 A 30,20 0 0 1 80 45 L80 80 Z" />
+          <path d="M20 50 L80 50" />
+          <path d="M35 80 L35 50" />
+          <path d="M65 80 L65 50" />
+          <path d="M50 50 L50 25" />
+          <path d="M42 80 L42 62 A 8,8 0 0 1 58 62 L58 80" stroke-width="2" />
+          <path d="M10 45 A 40,25 0 0 1 90 45" stroke-width="2" />
+          <!-- Garden tree arches -->
+          <path d="M8 80 C8 72, 14 72, 14 80" />
+          <path d="M92 80 C92 72, 86 72, 86 80" />
+          <path d="M86 80 C86 74, 80 74, 80 80" />
+        </svg>
+      </div>
+      <div class="preloader-text" data-i18n="preloadTitle">Sanctuary of Elegance</div>
+      <div class="preloader-subtext" data-i18n="preloadSub">Exclusively Reserved</div>
+    </div>
+  </div>
+
+  <!-- Premium Header & Language Switcher -->
+  <header>
+    <a href="#" class="logo">
+      <img src="logovvsoon.png" alt="Aurelia" class="logo-img">
+    </a>
+    
+    <div class="header-actions">
+      <button id="audio-toggle" class="audio-btn" aria-label="Toggle Ambient Music">
+        <i class="fas fa-music"></i>
+      </button>
+
+      <div class="lang-selector">
+        <button class="lang-btn">
+          <i class="fas fa-globe"></i> EN <i class="fas fa-chevron-down" style="font-size:0.75rem;"></i>
+        </button>
+        <ul class="lang-dropdown">
+          <li><a href="#" data-lang="en">English (EN)</a></li>
+          <li><a href="#" data-lang="tr">Türkçe (TR)</a></li>
+          <li><a href="#" data-lang="de">Deutsch (DE)</a></li>
+          <li><a href="#" data-lang="ru">Русский (RU)</a></li>
+          <li><a href="#" data-lang="ar">العربية (AR)</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section with Premium image styling -->
+  <section class="hero">
+    <div class="hero-bg hero-bg-1"></div>
+    <div class="hero-bg hero-bg-2"></div>
+    <div class="hero-bg hero-bg-3"></div>
+    <div class="hero-content">
+      <div class="hero-fomo-ticker">
+        <span class="pulse-dot"></span>
+        <span data-i18n="fomoTicker">Only 3 Penthouses Remaining</span>
+      </div>
+      
+      <h1 data-i18n="heroTitle">The Pinnacle of Ultra-Luxury Living</h1>
+      <p class="hero-subtitle" data-i18n="heroSubtitle">An architectural masterpiece designed exclusively for the global elite. Request private access to review the remaining residences.</p>
+      
+      <!-- Live Luxury FOMO Stats -->
+      <div class="live-stats">
+        <div class="stat-item">
+          <div class="stat-val" id="visitor-count" data-i18n="stat1Val">14 Active</div>
+          <div class="stat-lbl" data-i18n="stat1Lbl">VIP Clients Online</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-val" id="timer-count" data-i18n="stat2Val">03h 48m 12s</div>
+          <div class="stat-lbl" data-i18n="stat2Lbl">Invitation Closes In</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-val" data-i18n="stat3Val">$4.0M</div>
+          <div class="stat-lbl" data-i18n="stat3Lbl">Est. Starting Value</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Premium Gallery Section -->
+  <section class="gallery-section reveal" id="gallery">
+    <div class="gallery-header">
+      <h2 data-i18n="galleryTitle">The Residences</h2>
+      <p data-i18n="gallerySubtitle">A visual journey through the ultra-luxury private estates designed for the elite.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="render1.png" alt="Estate Exterior View">
+        <div class="item-overlay">
+          <span class="item-category" data-i18n="categoryExterior">Exterior</span>
+          <h4 class="item-title" data-i18n="titleEstate1">The Grand Garden Mansion</h4>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="render12.png" alt="Estate Interior View">
+        <div class="item-overlay">
+          <span class="item-category" data-i18n="categoryInterior">Interior</span>
+          <h4 class="item-title" data-i18n="titleEstate2">Majestic Living Space</h4>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="render13.png" alt="Penthouse View">
+        <div class="item-overlay">
+          <span class="item-category" data-i18n="categoryPenthouse">Penthouse</span>
+          <h4 class="item-title" data-i18n="titleEstate3">Aura Penthouse Suite</h4>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="render134.png" alt="Garden Vista">
+        <div class="item-overlay">
+          <span class="item-category" data-i18n="categoryExterior">Exterior</span>
+          <h4 class="item-title" data-i18n="titleEstate4">Sovereign Courtyard</h4>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="render15.png" alt="Elite Lounge">
+        <div class="item-overlay">
+          <span class="item-category" data-i18n="categoryInterior">Interior</span>
+          <h4 class="item-title" data-i18n="titleEstate5">Imperial Dining & Salon</h4>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="render16.png" alt="Infinity Pool View">
+        <div class="item-overlay">
+          <span class="item-category" data-i18n="categoryPenthouse">Penthouse</span>
+          <h4 class="item-title" data-i18n="titleEstate6">Celestial Infinity Pool</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Premium Floor Plan Visualizer Section -->
+  <section class="floorplan-section reveal" id="floorplans">
+    <div class="section-header">
+      <h2 data-i18n="floorplansTitle">Architectural Layouts</h2>
+      <p data-i18n="floorplansSubtitle">Select a residence floor plan below to inspect spatial configurations.</p>
+    </div>
+    <div class="floorplan-container">
+      <div class="floorplan-nav">
+        <button class="floorplan-tab active" data-residence="villa" data-i18n="tabVilla">Grand Garden Villa</button>
+        <button class="floorplan-tab" data-residence="suite" data-i18n="tabSuite">Majestic Living Suite</button>
+        <button class="floorplan-tab" data-residence="penthouse" data-i18n="tabPenthouse">Celestial Penthouse</button>
+      </div>
+      <div class="floorplan-display">
+        <div class="floorplan-image-wrapper">
+          <img id="floorplan-img" src="render1.png" alt="Grand Garden Villa Layout">
+        </div>
+        <div class="floorplan-details">
+          <h3 id="floorplan-title" data-i18n="titleEstate1">The Grand Garden Mansion</h3>
+          <div class="floorplan-specs">
+            <div class="spec-row"><span class="spec-label" data-i18n="specArea">Total Area</span><span class="spec-value" id="spec-val-area">620 m² / 6,670 ft²</span></div>
+            <div class="spec-row"><span class="spec-label" data-i18n="specBedrooms">Bedrooms</span><span class="spec-value" id="spec-val-beds">5 Master Suites</span></div>
+            <div class="spec-row"><span class="spec-label" data-i18n="specBathrooms">Bathrooms</span><span class="spec-value" id="spec-val-baths">6.5 En-Suite</span></div>
+            <div class="spec-row"><span class="spec-label" data-i18n="specCeiling">Ceiling Height</span><span class="spec-value" id="spec-val-ceiling">4.2 m / 13.8 ft</span></div>
+            <div class="spec-row"><span class="spec-label" data-i18n="specGarden">Private Garden</span><span class="spec-value" id="spec-val-garden">350 m² with heated pool</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Premium Application & Pitch Container -->
+  <section class="registration-container" id="apply">
+    <div class="exclusivity-pitch">
+      <h2 data-i18n="pitchTitle">An Unrivaled Sanctuary</h2>
+      <ul class="pitch-details">
+        <li>
+          <i class="fas fa-user-shield"></i>
+          <span data-i18n="pitch2">24/7 personalized concierge and white-glove butler service.</span>
+        </li>
+        <li>
+          <i class="fas fa-water"></i>
+          <span data-i18n="pitch3">Breathtaking 360° panoramic skyline & water views.</span>
+        </li>
+        <li>
+          <i class="fas fa-dumbbell"></i>
+          <span data-i18n="pitch4">State-of-the-art private gym, pool & elegant lobby.</span>
+        </li>
+      </ul>
+    </div>
+
+    <!-- VIP Application Card -->
+    <div class="vip-form-card">
+      <h3 data-i18n="formTitle">Request Private Invitation</h3>
+      <p class="form-tagline" data-i18n="formSubtitle">Entrance is strictly by invitation only. Enter your credentials below to schedule a private gallery viewing.</p>
+      
+      <form id="vip-registration-form">
+        <div class="form-group">
+          <label for="fullName" data-i18n="lblValName">Full Name</label>
+          <input type="text" id="fullName" class="form-control" placeholder="e.g. Sir Richard Sterling" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="email" data-i18n="lblValEmail">Email Address</label>
+          <input type="email" id="email" class="form-control" placeholder="sterling@private.com" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="phone" data-i18n="lblValPhone">Phone Number</label>
+          <input type="tel" id="phone" class="form-control" placeholder="e.g. +1 (555) 019-2831" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="contactTime" data-i18n="lblValTime">Preferred Contact Method</label>
+          <select id="contactTime" class="form-control" required style="appearance: none;">
+            <option value="secure-chat" data-i18n="optWhatsapp">WhatsApp Secured Chat</option>
+            <option value="phone" data-i18n="optPhone">Phone Call</option>
+            <option value="email" data-i18n="optEmail">Email Selection</option>
+          </select>
+        </div>
+        
+        <button type="submit" class="btn-gold">
+          <span data-i18n="btnSubmit">Apply For VIP Gallery Access</span>
+          <i class="fas fa-arrow-right"></i>
+        </button>
+      </form>
+
+      <!-- Successful application overlay -->
+      <div class="success-overlay" id="vip-success">
+        <div class="success-icon">
+          <i class="fas fa-check"></i>
+        </div>
+        <h3 data-i18n="successTitle" class="text-gold">Registration Approved</h3>
+        <p data-i18n="successDesc" style="font-size: 0.9rem; margin-top: 15px; max-width: 320px;">Your request has been securely logged. A private client relations manager will contact you within 2 hours to confirm your invitation details.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Luxury Footer -->
+  <footer>
+    <div class="footer-logo" data-i18n="logo">LUXURY LIVING</div>
+    <p>&copy; 2026 Luxury Living Private Estates. All Rights Reserved. Access Restricted to Registered VIP Members.</p>
+  </footer>
+
+  <!-- Container for Floating FOMO Alerts -->
+  <div id="toast-container"></div>
+
+  <!-- VIP Secure Chat Float Button (WhatsApp Integration) -->
+  <a href="https://wa.me/905442859915?text=Hello%2C%20I%20am%20interested%20in%20the%20Luxury%20Living%20residences." target="_blank" class="secure-chat-float" id="chat-float" style="text-decoration: none;">
+    <div class="chat-pulse"></div>
+    <div class="chat-btn">
+      <i class="fab fa-whatsapp"></i>
+      <span class="chat-text" data-i18n="chatFloatText">Secure VIP Chat</span>
+    </div>
+  </a>
+
+  <!-- Lightbox Component -->
+  <div id="lightbox" class="lightbox">
+    <span class="lightbox-close">&times;</span>
+    <button class="lightbox-prev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+    <img class="lightbox-img" src="" alt="Enlarged Estate View">
+    <button class="lightbox-next" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+  </div>
+
+  <!-- Custom Logic script -->
+  <script src="app.js"></script>
+</body>
+</html>
